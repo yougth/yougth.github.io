@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /soulbot/
+
+Sitemap: https://www.990040.xyz/sitemap.xml
